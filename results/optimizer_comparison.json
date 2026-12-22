@@ -1,0 +1,6 @@
+{
+    "adam_relative_l2": 0.00311303255148232,
+    "adam_lbfgs_relative_l2": 0.0010482418583706021,
+    "relative_error_reduction_percent": 66.3273081461527,
+    "optimization_time_seconds": 3.3897664546966553
+}
